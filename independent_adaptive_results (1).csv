@@ -1,0 +1,11 @@
+instance,predicted_configuration,status,runtime,total_wall_time,primal_bound,gap,solutions_found
+n2seq36q.mps.gz,no_presolve,timelimit,5.047395,6.765826748999643,237600.0,3.5692307692307694,2
+momentum1.mps.gz,no_presolve,timelimit,5.001914,6.3751011900003505,365999.37781724543,2.8029375133590504,2
+neos-911970.mps.gz,no_separation,timelimit,5.000943,5.173096823999913,80.70340244054678,0.5464263620408419,67
+swath3.mps.gz,no_presolve,timelimit,5.002862,5.271596641000542,,,0
+ex9.mps.gz,no_presolve,timelimit,5.284232,7.469391218000055,,,0
+neos-3627168-kasai.mps.gz,no_presolve,timelimit,5.000573,5.092509129000064,1597447.8199999984,0.6723319636234633,1
+neos-3555904-turama.mps.gz,no_presolve,timelimit,16.070013,18.702057137999873,,,0
+eilA101-2.mps.gz,no_presolve,timelimit,5.005226,7.949147280000034,2891.029842,,1
+neos-1354092.mps.gz,no_separation,timelimit,5.019547,5.676312353999492,,,0
+traininstance6.mps.gz,no_separation,timelimit,5.001481,5.406664971000282,,,0
